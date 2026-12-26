@@ -6,6 +6,9 @@ on:
     # 每两个月的第1天执行（1月、3月、5月、7月、9月、11月）
     - cron: '11 10 * * 1'
   workflow_dispatch:  # 允许手动触发
+  push:
+    branches:
+      - main   # 推送到 main 分支才触发
 
 permissions:
   contents: read
